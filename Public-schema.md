@@ -4,4 +4,4 @@ You can [perform introspection](https://graphql.org/learn/introspection/) agains
 
 Alternatively, you can download the latest version of the public schema here:
 
-[schema.docs.graphql](https://solarhr.ior/schema.docs.graphql)
+[schema.docs.graphql](https://app.solarhr.io/api/schema.docs.graphql)
