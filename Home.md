@@ -7,3 +7,4 @@ The SolarHR GraphQL API offers flexibility and the ability to define precisely t
 ### Overview
 * [Authentication](Authentication)
 * [Public schema](Public-schema)
+* [Changelog](Changelog)
