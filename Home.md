@@ -7,4 +7,4 @@ To create integrations, retrieve data, and automate your workflows, use the Sola
 The SolarHR GraphQL API offers flexibility and the ability to define precisely the data you want to fetch.
 
 ### Overview
-* Public schema
+* [Public schema](Public-schema.md)
