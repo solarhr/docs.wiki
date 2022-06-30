@@ -1,0 +1,1 @@
+# SolarHR GraphQL API
